@@ -1,0 +1,219 @@
+<!-- Declara o tipo de documento como HTML5 -->
+<!DOCTYPE html>
+<!-- Define o elemento raiz do documento com idioma português do brasil -->
+<html lang="pt-br">
+  <!-- Inicio da seção de metadados do documento -->
+  <head>
+    <!-- Define a codificação de caracteres como UTF-8 para suportar caractreres especiais -->
+    <meta charset="UTF-8" />
+    <!-- Configura a viewport para responsividade, ajustando a largura ao dispositivo e definindo zoom inicial -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Define o titulo da pagina exibido na aba do navegador -->
+    <title>Projeto Bootstrap 1</title>
+    <!-- Inclui o arquivo CSS do Bootstrap 5.3.8 via CDN para estilização padrão -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <!-- Inclui o arquivo CSS personalizado para estilos especificos da pagina -->
+    <link rel="stylesheet" href="styles.css" />
+    <!-- Inclui a biblioteca de icones do bootstrap Icons via CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    /></head
+  ><!-- Fim da seção de metadados -->
+  <!-- Inicio do corpo da pagina, onde o conteúdo visual é definido -->
+  <body>
+    <!-- Define o cabeçalho da pagina com a clase logo-area para estilização -->
+    <header class="logo-area">
+      <!-- Insere um arquivo de imagem da pasta Assets como logo com descrição alternativa para acessibilidade -->
+      <img src="./Assets/logo1.png" alt="logo" />
+    </header>
+    <!-- Fim do cabeçalho -->
+    <!-- Define a barra de navegação com classes do bootstrap para responsividade e estilo claro -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+      <!-- Container fluido para centralizar e ajustar o conteúdo da navbar -->
+      <div class="container-fluid">
+        <!-- botão de alternância para menu em dispositivos moveis -->
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <!-- Icone do botão de alternancia (hamburguer) -->
+          <span class="navbar-toggler-icon"></span></button
+        ><!-- Fim do botão de alternancia -->
+        <!-- div que contém o menu colapsavel, identificado por navbarNav -->
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <!-- Lista de itensde navegação, centralizada horizontalmente com mx-auto -->
+          <ul class="navbar-nav mx-auto">
+            <!-- Item individual do menu -->
+            <li class="nav-item">
+              <!-- Link do menu "Inicio", marcado como ativo -->
+              <a href="#" class="nav-link active" aria-current="page">Início</a>
+            </li>
+            <!-- Fim do item Início -->
+            <!-- Item individual do menu -->
+            <li class="nav-item">
+              <!-- Link do menu "Sobre", marcado como ativo -->
+              <a href="#" class="nav-link active" aria-current="page">Sobre</a>
+            </li>
+            <!-- Fim do item sobre -->
+            <!-- Item individual do menu -->
+            <li class="nav-item">
+              <!-- Link do menu "Serviços", marcado como ativo -->
+              <a href="#" class="nav-link active" aria-current="page"
+                >Serviços</a
+              >
+            </li>
+            <!-- Fim do item serviços -->
+            <!-- Item individual do menu -->
+            <li class="nav-item">
+              <!-- Link do menu "Contato", marcado como ativo -->
+              <a href="#" class="nav-link active" aria-current="page"
+                >Contato</a
+              >
+            </li>
+            <!-- Fim do item Contato -->
+          </ul>
+          <!-- Fim da lista de itens de navegação -->
+        </div>
+        <!-- Fim da div colapsável -->
+      </div>
+      <!-- Fim da div container fuido -->
+    </nav>
+    <!-- Fim da barra de navegação -->
+
+    <!-- Define a seção lateral para o menu de redes sociais com a classe social-menu -->
+    <aside class="social-menu">
+      <!-- Link para o facebook com icone do bootstrap icons -->
+      <a href="#" title="Facebook"><i class="bi bi-facebook"></i></a>
+      <!-- Link para o Twitter com icone do bootstrap icons -->
+      <a href="#" title="Twitter"><i class="bi bi-twitter-x"></i></a>
+      <!-- Link para o Instagram com icone do bootstrap icons -->
+      <a href="#" title="Instagram"><i class="bi bi-instagram"></i></a>
+      <!-- Link para o LinkedIn com icone do bootstrap icons -->
+      <a href="#" title="LinkedIn"><i class="bi bi-linkedin"></i></a>
+    </aside>
+    <!-- Fim da seção de redes sociais -->
+
+    <!-- Define a area principal de contéudo com a classe content-area -->
+    <main class="content-area">
+      <!-- titulo principal da pagina -->
+      <h1 class="h1">Bem-Vindo à Minha Página hacker</h1>
+
+      <!-- Parágrafo com texto de exemplo -->
+      <p>
+        Os hackers dificilmente agem somente por benefício próprio. Quando
+        invadem algum programa ou obtém alguma chave de segurança, eles sempre o
+        fazem para trazer alguma informação que pode servir como conhecimento ou
+        auxílio a terceiros, além de alertar empresas sobre vulnerabilidades em
+        seus produtos. Embora a prática também seja um crime e os hackers sejam
+        vistos como os únicos vilões da Internet, dificilmente eles terão como
+        propósito a simples destruição do trabalho de outra pessoa ou a prática
+        de pirataria.
+      </p>
+
+      <!-- Seção para exibir uma galeria de imagens -->
+      <section class="imagens" id="galeria">
+        <!-- titulo de nivel 2 para a seção de imagens -->
+        <!-- <h2>Galeria de Imagens</h2> -->
+        <!-- Container para agrupar as imagens da galeria -->
+        <div class="galeria">
+          <!-- Imagem 1 com descrição -->
+          <div class="imagem-com-info">
+            <!-- Imagem 1 da galeria, com caminho relativo e texto alternativo para acessibilidade -->
+            <img src="./Assets/img1.jpeg" alt="Imagem 1" />
+            <p class="info-balao">
+              Roubo de dados bancários por meio da internet.
+            </p>
+          </div>
+          <div class="imagem-com-info">
+            <!-- Imagem 2 da galeria, com caminho relativo e texto alternativo para acessibilidade -->
+            <img src="./Assets/img2.webp" alt="Imagem 2" />
+            <p class="info-balao">
+              Hacker operando em um ambiente seguro e escuro.
+            </p>
+          </div>
+          <div class="imagem-com-info">
+            <!-- Imagem 3 da galeria, com caminho relativo e texto alternativo para acessibilidade -->
+            <img src="./Assets/img3.png" alt="Imagem 3" />
+            <p class="info-balao">
+              Tecnologia e inteligência artificial no ciberespaço.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- divide texto com video -->
+      <div class="video-texto">
+        <div class="texto">
+          <strong class="texto-titulo"
+            >A formação do Hackers do Bem é ideal para você que ...</strong
+          >
+          <div class="texto-agrupa">
+            <div class="texto-item">
+              <span
+                >Deseja iniciar uma carreira em cibersegurança,
+                independentemente do seu nível de experiência.</span
+              >
+            </div>
+            <div class="texto-item">
+              <span
+                >Busca qualificação de alto nível, pensada por instituições com
+                boa reputação.</span
+              >
+            </div>
+            <div class="texto-item">
+              <span
+                >Valoriza um aprendizado com diferentes recursos pedagógicos e
+                capacitação na prática.</span
+              >
+            </div>
+            <div class="texto-item">
+              <span
+                >Quer construir uma rede de contatos sólida na área de
+                cibersegurança.</span
+              >
+            </div>
+          </div>
+        </div>
+        <div class="video">
+          <div class="video-hacke">
+            <video controls>
+              <source
+                src="Assets/A DEEP WEB Brasileira_ O que realmente acontece lá_.mp4"
+                type="video/mp4"
+              />
+              "Seu navegador não suporta o player de vídeo."
+            </video>
+          </div>
+        </div>
+      </div>
+    </main>
+    <!-- Fim da aréa principal -->
+
+    <!-- Define o radapé da página -->
+    <footer>
+      <!-- rodapé com simbolo de copyright e ano -->
+      <p>&copy; 2025 Todos os direitos reservados.</p>
+    </footer>
+    <!-- fim do rodapé -->
+
+    <!-- Inclui o JavaScript do bootstrap 5.3.8 via CDN para funcionalidades interativas -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+  <!-- Fim do corpo da página -->
+</html>
+<!-- Fim do documento HTML -->

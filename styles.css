@@ -1,0 +1,167 @@
+/* Define estilos para o elemento body */
+body {
+    min-height: 100vh;/* Define a altura minima como 100% da altura da viewport */
+    display: flex;/* Usa flexbox para organizar o layout */
+    flex-direction: column;/* Organiza os filhos do body em uma coluna vertical */ 
+}
+
+/* Define estilos para o elemento main */
+main {
+    flex: 1;/* faz o elemento main ocupar o espaço restante na direção vertical */
+}
+
+/* Define estilos para a área de conteúdo principal */
+.content-area {
+    max-width: 800px;/* Define a largura maxima da area de conteudo como 800pixels */
+    margin: 0 auto;/* Centraliza a area de conteudo horizontalmente */
+    padding: 2rem;/* Adiciona um preenchimento interno de 2rem em todos os lados */
+}
+
+.content-area p {
+    text-align: justify;/*Justificando o texto*/
+}
+
+.h1 {
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Define estilos para a area da logo */
+.logo-area {
+    text-align: center;/* Centraliza o conteudo da area da logo horizontalmente */
+    padding: 2rem 0;/* Adiciona preenchimento de 2rem na parte superior e inferior */
+    background-color: gray;
+}
+
+/* Define estilos para a imagem dentro da area da logo */
+.logo-area img{
+    max-width: 200px;/* Define a largura maxima da imagem como 200 pixels */
+    height: auto;/* Mantem a proporção da imagem ajustando a altura automaticamente */
+    border-radius: 10px;
+}
+
+/* Estiliza a seção de imagens */
+
+.imagens {
+    text-align: center; /* Centraliza conteudo */
+    padding: 20px; /* Espaçamento interno */
+    cursor: pointer; /* adicionar a mãozinha */
+}
+
+/* Estiliza o container da galeria de imagens */
+
+.galeria {
+    display: flex; /* Usa flebox para layout flexivel */
+    justify-content: center; /* Centraliza imagens horizontalmente */
+    gap: 20px; /* Espaço entre imagens */
+    flex-wrap: wrap;/* Permite que quebrem linha se faltar espaço */
+    margin-top: 20px;
+}
+
+/* Estiliza as imagens da galeria */
+
+
+.imagem-com-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.imagem-com-info img {
+  width: 200px; /* ajuste conforme necessário */
+  border-radius: 8px;
+  transition: transform 0.3s ease;/*adiciona uma transição suave quando o efeito acontece.*/
+  display: inline-block;
+}
+
+.imagem-com-info img:hover {/*aplica o efeito ao passar o mouse.*/
+    transform: translateY(-10px); /*move a imagem 10 pixels para cima.*/
+}
+
+.info-balao {
+  background-color: #f0f0f0;
+  color: #333;
+  padding: 8px 12px;
+  border-radius: 12px;
+  margin-top: 8px;
+  font-size: 0.9rem;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Videos */
+
+.video-texto {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+/* Texto */
+.texto {
+  flex: 1 1 50%;
+  max-width: 600px;
+}
+
+.texto-agrupa {
+  display: flex;
+  flex-direction: column;
+  gap: 16px; /* Espaço vertical entre os itens */
+  margin-top: 16px; /* Espaço entre o título e os itens */
+}
+
+.texto-item span {
+  font-size: 16px;
+  line-height: 1.5;
+  display: block;
+}
+
+/* Container do vídeo */
+.video {
+  flex: 1 1 40%;
+  max-width: 500px;
+}
+
+/* .video{
+    margin-left: 20px;
+} */
+
+
+
+.video-hacke video {
+  width: 100%;
+  height: auto; /* Mantém proporção */
+  border-radius: 8px; /* Opcional: deixa as bordas arredondadas */ 
+}
+
+/* Define estilos para o menu de redes sociais */
+.social-menu{
+    position: fixed;/* fixa o menu na posição especificada, mesmo com rolagem */
+    top: 50%;/* Posiciona o menu verticalmente no centro da tela */
+    left: 0;/* alinha o menu a borda esquerda da tela */
+    transform: translateY(-50%);/* Desloca o menu para cima em 50% de sua altura para centraliza-lo verticalmente */
+    background-color: #f8f9fa;/* Define a cor de como cinza claro */
+    padding: 1rem;/* Adiciona preenchimento interno de 1 rem em todos os lados */
+    border-radius: 0 10px 10px 0;/* Arredonda as bordas direita superior e inferior em 10 pixels */
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);/* Adiciona uma sombra suave a direita e abaixo do menu */ 
+}
+
+/* Define estilos para os links do menu de redes sociais */
+.social-menu a {
+    display: block;/* Faz cada link ocupar uma linha inteira */
+    margin: 0.5rem 0;/* Adiciona margem de 0.5rem na parte superior e inferior */
+    color: #333;/* Define a cor dos icones como cinza escuro */
+    font-size: 1.5rem;/* Define o tamanho da fonte dos icones como 1.5rem */
+}
+
+/* Define estilos para o rodape */
+footer{
+    background-color: #f8f9fa;/* Define a cor de fundo do rodape como cinza claro */
+    padding: 1rem 0 0;/* Adiciona preenchimento de 1rem na parte superior e inferior */
+    text-align: center;/* Centraliza o texto do rodape horizontalmente */
+    justify-content: center;/*centraliza verticalmente*/
+    font-weight: bold;/*coloca em negrito*/
+    background-color: gray;
+}
